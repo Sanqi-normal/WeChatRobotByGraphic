@@ -1,0 +1,2 @@
+# WeChatRobotByGraphic
+利用图像识别判断控件位置实现微信自动化
