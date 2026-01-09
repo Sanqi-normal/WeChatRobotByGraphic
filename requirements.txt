@@ -1,0 +1,33 @@
+# 微信机器人核心依赖
+pyautogui>=0.9.54
+pillow>=10.0.0
+pynput>=1.7.6
+opencv-python>=4.8.1
+numpy>=1.24.3
+requests>=2.31.0
+websockets>=12.0
+aiohttp>=3.9.0
+keyboard
+# 屏幕截图和图像处理
+mss>=7.0.1
+pygetwindow>=0.0.9
+pyrect>=0.2.0
+
+# 配置管理
+python-dotenv>=1.0.0
+
+# 定时任务
+schedule>=1.2.0
+croniter>=2.0.2
+
+# 日志和调试
+loguru>=0.7.2
+
+# 开发工具
+black>=23.9.0
+flake8>=6.1.0
+pytest>=7.4.0
+
+# api
+openai
+zai-sdk
